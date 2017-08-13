@@ -32,6 +32,8 @@ pip install --upgrade insuranceqa_data
 
 [问答数据](https://github.com/Samurais/insuranceqa-corpus-zh/wiki/%E9%97%AE%E7%AD%94%E8%AF%AD%E6%96%99)
 
+[Baseline模型和评测](https://github.com/Samurais/insuranceqa-corpus-zh/blob/release/deep_qa_1/baseline_article.pdf)
+
 ## 机器学习项目
 
 可将本语料库和以下开源码配合使用
