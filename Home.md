@@ -28,7 +28,7 @@ pip install --upgrade insuranceqa_data
 
 进一步了解：
 
-[问答对数据](https://github.com/Samurais/insuranceqa-corpus-zh/wiki/%E9%97%AE%E7%AD%94%E5%AF%B9%E8%AF%AD%E6%96%99)
+[问答对数据](https://github.com/Samurais/insuranceqa-corpus-zh/wiki/%E9%97%AE%E7%AD%94%E5%AF%B9%E6%95%B0%E6%8D%AE)
 
 [问答数据](https://github.com/Samurais/insuranceqa-corpus-zh/wiki/%E9%97%AE%E7%AD%94%E8%AF%AD%E6%96%99)
 
