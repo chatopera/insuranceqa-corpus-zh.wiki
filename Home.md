@@ -38,11 +38,11 @@ pip install --upgrade insuranceqa_data
 
 可将本语料库和以下开源码配合使用
 
-[DeepQA2](https://github.com/Samurais/DeepQA2)
 
-[InsuranceQA TensorFlow](https://github.com/l11x0m7/InsuranceQA)
+[deep-qa-1](https://github.com/Samurais/insuranceqa-corpus-zh/tree/release/deep_qa_1): Baseline model
+[InsuranceQA TensorFlow](https://github.com/l11x0m7/InsuranceQA_zh): CNN with TensorFlow
 
-[Chatbot Retrieval](https://github.com/dennybritz/chatbot-retrieval)
+
 
 ## 声明
 
