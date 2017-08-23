@@ -40,6 +40,7 @@ pip install --upgrade insuranceqa_data
 
 
 [deep-qa-1](https://github.com/Samurais/insuranceqa-corpus-zh/tree/release/deep_qa_1): Baseline model
+
 [InsuranceQA TensorFlow](https://github.com/l11x0m7/InsuranceQA_zh): CNN with TensorFlow
 
 
