@@ -45,6 +45,7 @@ pip install --upgrade insuranceqa_data
 
 [n-grams-get-started](https://github.com/Samurais/insuranceqa-corpus-zh/wiki/N%E5%85%83%E6%A8%A1%E5%9E%8B): N元模型
 
+[word2vec-get-started](https://github.com/Samurais/word2vec-get-started)
 
 ## 声明
 
