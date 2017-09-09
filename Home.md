@@ -43,6 +43,7 @@ pip install --upgrade insuranceqa_data
 
 [InsuranceQA TensorFlow](https://github.com/l11x0m7/InsuranceQA_zh): CNN with TensorFlow
 
+[n-grams-get-started](https://github.com/Samurais/insuranceqa-corpus-zh/wiki/N%E5%85%83%E6%A8%A1%E5%9E%8B): N元模型
 
 
 ## 声明
